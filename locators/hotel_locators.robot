@@ -1,0 +1,16 @@
+*** Variables ***
+
+${popup_close}  xpath=//button[@id="closeButton"]
+${hotel_link}  xpath=(//a[@href="/hotels"])[2]
+${location_field}  xpath=//input[@data-testid="location-input-web"]
+${first_suggestion}  xpath=(//div[@class="flex"])[1]
+${search_button}  xpath=//button[@data-testid="search-hotels"]
+${couple_friendly_filter}  xpath=//input[@value="MP_CF"]
+${booknow_button}  xpath=//div[@data-hotel-id="1562406"]//button[text()="Book Now"]
+${reserve_button}  xpath=//button[@data-testid="reserve-recommended-room"]
+${firstname_field}  xpath=//input[@id="firstName-input"]
+${lastname_field}  xpath=//input[@id="lastName-input"]
+${email_field}  xpath=//input[@id="email-input"]
+${pay_button}  xpath=//button[@data-testid="payment-btn"]
+${profile_icon}  xpath=//div[@class="dropdownWrapper relative flex items-center py-15"]
+${logout_button}  xpath=//div[@class="flex relative gap-10 items-center hover:bg-primary-over px-20 py-10 group list-sm cursor-pointer duration-300 ease-in-out hover:pl-[25px]"]
